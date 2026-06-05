@@ -1,0 +1,10 @@
+# Binaries
+*.exe
+filelook
+filelook-*
+
+# Test outputs
+*.json
+
+# Go
+vendor/
